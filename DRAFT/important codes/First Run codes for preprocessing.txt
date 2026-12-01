@@ -1,0 +1,5 @@
+PROCESSED_PATH = os.path.join(DATASET_PATH, "processed")
+
+os.makedirs(PROCESSED_PATH, exist_ok=True)
+
+print("Preprocessing output folder:", PROCESSED_PATH)

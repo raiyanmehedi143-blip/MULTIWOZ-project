@@ -1,0 +1,15 @@
+# requirements.txt — MultiWOZ 2.2 DST research pipeline (Notebook 1 + Notebook 2)
+#
+# Exact versions used for the verified, full-scale run reported in REPORT.md. Colab already
+# ships numpy/pandas/scikit-learn/matplotlib/torch, so on Colab you typically only need to
+# `pip install shap seaborn`. For an exact, reproducible environment off-Colab:
+#
+#   pip install -r requirements.txt
+
+numpy==2.5.3
+pandas==3.0.5
+scikit-learn==1.9.1
+matplotlib==3.11.2
+seaborn==0.13.2
+torch==2.5.1
+shap==0.54.1
